@@ -1,0 +1,4 @@
+Initial state: False
+After first click: True
+After second click: False
+PASS: checkbox returned to its original state

@@ -1,0 +1,3 @@
+Prompt message: Please enter your name
+Prompt response: You entered Shakir Ahmed
+PASS: name appears in the response text

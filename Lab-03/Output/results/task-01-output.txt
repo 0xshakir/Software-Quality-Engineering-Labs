@@ -1,0 +1,5 @@
+PASS firstName = Shakir
+PASS lastName = Ahmed
+PASS userEmail = shakir@example.com
+PASS userNumber = 0300123456
+PASS gender 'Male' selected

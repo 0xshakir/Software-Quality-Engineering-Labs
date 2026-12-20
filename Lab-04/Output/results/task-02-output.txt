@@ -1,0 +1,3 @@
+Confirm text: Do you confirm action?
+Page result: You selected Cancel
+PASS: page reports that Cancel was selected

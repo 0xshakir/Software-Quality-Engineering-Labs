@@ -1,0 +1,4 @@
+Clicked Male: states = {'Male': True, 'Female': False, 'Other': False}
+Clicked Female: states = {'Male': False, 'Female': True, 'Other': False}
+Clicked Other: states = {'Male': False, 'Female': False, 'Other': True}
+PASS: only one radio button remains selected at a time

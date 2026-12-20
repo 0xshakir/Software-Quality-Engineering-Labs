@@ -1,0 +1,3 @@
+Screenshot saved: lab06-task-01-wikipedia.png  (https://www.wikipedia.org)
+Screenshot saved: lab06-task-01-python.png  (https://www.python.org)
+Screenshot saved: lab06-task-01-demoqa.png  (https://demoqa.com)

@@ -1,0 +1,4 @@
+By visible text -> Option 1
+By index (2)    -> Option 2
+By value ('1')  -> Option 1
+PASS: all three selection methods verified

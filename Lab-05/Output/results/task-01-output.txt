@@ -1,0 +1,5 @@
+Button 'Will enable 5 seconds' is clickable. Text: Will enable 5 seconds
+Button clicked after it became clickable.
+Colour-change element now has class: mt-4 text-danger btn btn-primary
+Button 'Visible after 5 seconds' is visible. Text: Visible After 5 Seconds
+PASS: all dynamic elements handled with explicit waits

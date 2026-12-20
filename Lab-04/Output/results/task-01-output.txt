@@ -1,0 +1,6 @@
+Alert text: You clicked a button
+Alert accepted.
+Confirm text: Do you confirm action?
+Confirm result: You selected Ok
+Prompt message: Please enter your name
+Prompt response: You entered Shakir Ahmed
