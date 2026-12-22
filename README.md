@@ -17,7 +17,7 @@ All lab work is in this repository, numbered as in the combined Lab Manual (Labs
 | 05 | Exploratory testing | Charters ready, sessions pending |
 | 06 | Regression and UAT | Draft, depends on Labs 01–05 |
 | 07 | Launch and navigate | Done |
-| 08 | Locating elements | Scripts added, run pending |
+| 08 | Locating elements | Done|
 | 09 | Form elements | Done |
 | 10 | Alerts and pop-ups | Done |
 | 11 | Screenshots | Done |
