@@ -1,8 +1,8 @@
-Implicit wait: element located after 5.03 s
-Explicit wait: element visible after 5.29 s
+Implicit wait: element located after 5.04 s
+Explicit wait: element visible after 5.42 s
 
 --- Comparison ---
-Implicit: 5.03 s | Explicit: 5.29 s
+Implicit: 5.04 s | Explicit: 5.42 s
 Both stop waiting as soon as the element is found, so times are close.
 Implicit wait applies globally to find_element and only checks presence in the DOM.
 Explicit wait targets one condition (e.g. visible/clickable), which is more precise.
