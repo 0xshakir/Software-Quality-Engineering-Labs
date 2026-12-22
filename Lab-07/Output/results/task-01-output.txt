@@ -1,6 +1,11 @@
-firstName: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
-lastName: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
-userNumber: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
-gender: valueMissing = True
-Form class after submit: was-validated
-PASS: empty required fields are rejected and highlighted
+Title: Google
+Current URL: https://www.google.com/
+----------------------------------------
+Title: Wikipedia
+Current URL: https://www.wikipedia.org/
+----------------------------------------
+Title: Welcome to Python.org
+Current URL: https://www.python.org/
+----------------------------------------
+Title after 2x back(): Google
+Title after 1x forward(): Wikipedia

@@ -1,0 +1,9 @@
+Text inputs found: 8
+1 firstName
+2 lastName
+3 userEmail
+4 userNumber
+5 dateOfBirthInput
+6 subjectsInput
+7 react-select-3-input
+8 react-select-4-input

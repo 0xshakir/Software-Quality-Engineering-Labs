@@ -1,6 +1,2 @@
-Value in phone field after typing letters: 'abcdefghij'
-border-color: rgb(220, 53, 69)
-patternMismatch: True | checkValidity: False
-validationMessage: 'Please match the requested format.'
-PASS: alphabetical phone number is rejected
-PASS (control): numeric phone number accepted, confirmation popup shown
+Title after back() twice: Example Domain
+Title after forward() once: Wikipedia

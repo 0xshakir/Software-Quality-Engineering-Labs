@@ -1,0 +1,4 @@
+Username field found by ID: username
+Username field found by NAME: username
+Username field found by CSS: input#username
+Username field found by XPATH: //input[@id='username']

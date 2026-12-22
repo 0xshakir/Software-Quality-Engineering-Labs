@@ -1,0 +1,6 @@
+firstName: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
+lastName: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
+userNumber: border-color=rgb(220, 53, 69) | valueMissing=True | message='Please fill out this field.'
+gender: valueMissing = True
+Form class after submit: was-validated
+PASS: empty required fields are rejected and highlighted

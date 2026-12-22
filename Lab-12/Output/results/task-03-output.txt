@@ -1,0 +1,6 @@
+Mismatch -> page error: 'Passwords do not match'
+Mismatch -> native validationMessage: 'Passwords do not match'
+Mismatch -> border-color: rgb(220, 53, 69)
+PASS: mismatched passwords are rejected with an error
+Match -> success message: 'Registration successful'
+PASS (control): matching passwords accepted
