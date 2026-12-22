@@ -13,9 +13,9 @@ All lab work is in this repository, numbered as in the combined Lab Manual (Labs
 | 01 | Test case design | Done |
 | 02 | Bug reporting | Done |
 | 03 | Business-rule discovery | Done (peer cross-check not performed) |
-| 04 | EP, BVA, decision tables | Written, execution pending |
-| 05 | Exploratory testing | Charters ready, sessions pending |
-| 06 | Regression and UAT | Draft, depends on Labs 01–05 |
+| 04 | EP, BVA, decision tables | Done (peer check not performed) |
+| 05 | Exploratory testing | Scripted probe done; pair session not performed |
+| 06 | Regression and UAT | Done (UAT signature pending) |
 | 07 | Launch and navigate | Done |
 | 08 | Locating elements | Done|
 | 09 | Form elements | Done |
