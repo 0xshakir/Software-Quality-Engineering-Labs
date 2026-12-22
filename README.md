@@ -10,9 +10,9 @@ All lab work is in this repository, numbered as in the combined Lab Manual (Labs
 
 | Lab | Topic | State |
 |---|---|---|
-| 01 | Test case design | Written, execution pending |
-| 02 | Bug reporting | Written, execution pending |
-| 03 | Business-rule discovery | Written, execution pending |
+| 01 | Test case design | Done |
+| 02 | Bug reporting | Done |
+| 03 | Business-rule discovery | Done (peer cross-check not performed) |
 | 04 | EP, BVA, decision tables | Written, execution pending |
 | 05 | Exploratory testing | Charters ready, sessions pending |
 | 06 | Regression and UAT | Draft, depends on Labs 01–05 |
